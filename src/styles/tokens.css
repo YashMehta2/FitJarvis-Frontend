@@ -1,0 +1,47 @@
+:root {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Fluid typography */
+  --text-sm: clamp(0.875rem, 0.84rem + 0.15vw, 0.95rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.35rem);
+  --text-xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+
+  /* High-contrast WCAG AA palette */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-border: #cbd5e1;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  --color-primary: #0f766e;
+  --color-primary-hover: #115e59;
+  --color-primary-text: #ffffff;
+
+  --color-ok-bg: #dcfce7;
+  --color-ok-text: #14532d;
+  --color-ok-border: #86efac;
+
+  --color-err-bg: #fee2e2;
+  --color-err-text: #7f1d1d;
+  --color-err-border: #fca5a5;
+
+  --color-warn-bg: #fef3c7;
+  --color-warn-text: #78350f;
+  --color-warn-border: #fcd34d;
+
+  --color-focus: #1d4ed8;
+
+  /* Spacing & sizing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --touch-target: 44px;
+  --container-max: 64rem;
+}
